@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AutoIVI Infotainment System</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <div class="infotainment-screen">
+
+        <!-- TOP STATUS BAR -->
+
+        <header class="status-bar">
+
+            <div class="brand">
+                <span class="brand-icon">A</span>
+                <span>AUTOIVI</span>
+            </div>
+
+            <div class="status-information">
+
+                <span id="system-time">10:30 AM</span>
+
+                <span id="temperature">28°C</span>
+
+                <span id="bluetooth-indicator">BT OFF</span>
+
+                <span id="system-status">SYSTEM READY</span>
+
+            </div>
+
+        </header>
+
+
+        <!-- MAIN APPLICATION AREA -->
+
+        <main class="main-screen">
+
+            <section class="welcome-section">
+
+                <h1 id="welcome-message">
+                    Welcome to AutoIVI
+                </h1>
+
+                <p>Select an application to continue</p>
+
+            </section>
+
+
+            <!-- APPLICATION ICONS -->
+
+            <section class="application-grid">
+
+                <button class="app-card" data-page="audio">
+                    <span class="app-icon">♫</span>
+                    <span>Audio</span>
+                </button>
+
+                <button class="app-card" data-page="bluetooth">
+                    <span class="app-icon">ᛒ</span>
+                    <span>Bluetooth</span>
+                </button>
+
+                <button class="app-card" data-page="phone">
+                    <span class="app-icon">☎</span>
+                    <span>Phone</span>
+                </button>
+
+                <button class="app-card" data-page="navigation">
+                    <span class="app-icon">➤</span>
+                    <span>Navigation</span>
+                </button>
+
+                <button class="app-card" data-page="settings">
+                    <span class="app-icon">⚙</span>
+                    <span>Settings</span>
+                </button>
+
+                <button class="app-card" data-page="voice">
+                    <span class="app-icon">🎙</span>
+                    <span>Voice Assistant</span>
+                </button>
+
+                <button class="app-card" data-page="system">
+                    <span class="app-icon">⏻</span>
+                    <span>System</span>
+                </button>
+
+            </section>
+
+
+            <!-- DYNAMIC APPLICATION CONTENT -->
+
+            <section id="app-content" class="app-content">
+
+                <h2>Infotainment Home</h2>
+
+                <p>Your automotive infotainment system is ready.</p>
+
+            </section>
+
+        </main>
+
+
+        <!-- BOTTOM CONTROL BAR -->
+
+        <footer class="bottom-bar">
+
+            <button id="home-button">⌂ Home</button>
+
+            <span id="connection-status">
+                No phone connected
+            </span>
+
+            <button id="power-button">⏻ Power</button>
+
+        </footer>
+
+    </div>
+
+
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>
